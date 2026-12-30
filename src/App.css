@@ -749,68 +749,6 @@ a {
   box-sizing: border-box;
 }
 
-.team-section {
-  background: #070a18;
-}
-
-.team-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-
-.team-card {
-  text-align: center;
-  padding: 40px 20px;
-  border: 1px solid var(--border);
-  background: linear-gradient(145deg, #111b36, #090e20);
-  position: relative;
-}
-
-.featured-team {
-  border-color: var(--blue);
-  box-shadow: 0 0 30px rgba(76,141,255,.1);
-}
-
-.team-number {
-  position: absolute;
-  top: 15px;
-  left: 18px;
-  color: var(--muted);
-  font-size: 11px;
-}
-
-.team-avatar {
-  display: grid;
-  place-items: center;
-  margin: 15px auto 25px;
-  height: 80px;
-  width: 80px;
-  border-radius: 50%;
-  border: 1px solid var(--blue);
-  background: rgba(76,141,255,.1);
-  color: var(--cyan);
-  font-size: 30px;
-}
-
-.team-card h3 {
-  font-family: 'Orbitron', sans-serif;
-  font-size: 13px;
-  margin-bottom: 12px;
-}
-
-.team-card p {
-  color: var(--cyan);
-  font-size: 17px;
-}
-
-.team-card small {
-  display: block;
-  color: var(--muted);
-  margin-top: 12px;
-  font-size: 10px;
-  letter-spacing: 2px;
-}
 
 /* CTA */
 
