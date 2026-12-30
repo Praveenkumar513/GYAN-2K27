@@ -922,9 +922,11 @@ a {
   }
 
   .hero-content {
-    padding-top: 30px;
+    width: 100%;
+    max-width: 100%;
+    padding: 30px 12px 0;
+    box-sizing: border-box;
   }
-
   .edition-tag {
     font-size: 8px;
     letter-spacing: 1px;
@@ -937,18 +939,26 @@ a {
   }
 
  
-.hero h1 {
-  font-size: clamp(38px, 11.5vw, 64px);
-  white-space: nowrap;
-  width: 100%;
-  text-align: center;
-  letter-spacing: -1px;
-}
-
-  .hero h1 span {
-    margin-left: 5px;
+  .hero h1 {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: clamp(34px, 10.5vw, 58px);
+    letter-spacing: -2px;
+    white-space: nowrap;
+    transform: none;
   }
 
+   .hero h1 span {
+    margin-left: 5px;
+    flex-shrink: 0;
+  }
   .hero-divider {
     font-size: 8px;
     letter-spacing: 2px;
