@@ -197,7 +197,7 @@ a {
     width: 100%;
     max-width: 100%;
     box-sizing: border-box;
-    font-size: clamp(28px, 9vw, 42px) !important;
+   font-size: clamp(32px, 10vw, 48px) !important;
     letter-spacing: -1px;
     white-space: nowrap;
     margin: 0 auto;
