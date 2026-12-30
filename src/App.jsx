@@ -88,8 +88,7 @@ function App() {
             <p className="hero-overline">JANUARY 7 & 8, 2027 · AVANTHI INSTITUTE OF ENGINEERING & TECHNOLOGY</p>
 
             <h1>
-              GYAN
-              <span>2K27</span>
+              GYAN 2K27
             </h1>
 
             <div className="hero-divider">
