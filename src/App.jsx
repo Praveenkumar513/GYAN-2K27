@@ -218,12 +218,12 @@ function App() {
         {/* PATRONS & ORGANISING LEADERSHIP */}
         <section className="section team-section" id="patrons">
           <div className="section-heading">
-            <span className="section-label">05 / LEADERSHIP & GUIDANCE</span>
+            <span className="section-label">04 / LEADERSHIP & GUIDANCE</span>
             <h2>THE PEOPLE <span>BEHIND GYAN.</span></h2>
             <p>With the guidance and support of Avanthi Group of Colleges.</p>
           </div>
           <div className="patron-feature">
-            <span className="team-number">CHIEF PATRON</span>
+            <h3>CHIEF PATRON</h3>
             <h3>Sri M. Srinivasa Rao</h3>
             <p>Former State Minister – Andhra Pradesh</p>
             <small>Founder / Chairman, Avanthi Group of Colleges</small>
@@ -244,7 +244,7 @@ function App() {
         {/* STUDENT & FACULTY COORDINATORS */}
         <section className="section coordinators-section" id="coordinators">
           <div className="section-heading">
-            <span className="section-label">06 / CSE COORDINATION TEAM</span>
+            <span className="section-label">05 / CSE COORDINATION TEAM</span>
             <h2>MEET THE <span>COORDINATORS.</span></h2>
             <p>Connect with the student and faculty coordinators for GYAN 2K27 CSE events.</p>
           </div>
