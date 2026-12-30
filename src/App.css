@@ -680,12 +680,11 @@ a {
   box-sizing: border-box;
 }
 
-.patron-grid .team-card {
-  min-height: 152px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+.patron-grid .team-card h3 {
+  width: 100%;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .featured-team {
