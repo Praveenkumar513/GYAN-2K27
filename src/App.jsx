@@ -229,11 +229,11 @@ function App() {
             <small>Founder / Chairman, Avanthi Group of Colleges</small>
           </div>
           <div className="team-grid patron-grid">
-            <div className="team-card">PATRON</span><h3>Dr. M. L. Priyanka</h3><p>General Secretary</p><small>Avanthi Group of Colleges</small></div>
-            <div className="team-card">PATRON</span><h3>Sri I. Shravan Kumar</h3><p>Managing Director</p><small>Avanthi Group of Colleges</small></div>
-            <div className="team-card">PATRON</span><h3>Sri M. V. S. Nandish</h3><p>Vice President</p><small>Avanthi Group of Colleges</small></div>
-            <div className="team-card">CO-PATRON</span><h3>Dr. B. Murali Krishna</h3><p>Principal</p><small>Avanthi Institute of Engineering & Technology</small></div>
-            <div className="team-card">CO-PATRON</span><h3>Dr. A. Chandra Sekhar</h3><p>Director – HR</p><small>Avanthi Group of Colleges</small></div>
+            <div className="patron-feature">PATRON<h3>Dr. M. L. Priyanka</h3><p>General Secretary</p><small>Avanthi Group of Colleges</small></div>
+            <div className="team-card">PATRON<h3>Sri I. Shravan Kumar</h3><p>Managing Director</p><small>Avanthi Group of Colleges</small></div>
+            <div className="team-card">PATRON<h3>Sri M. V. S. Nandish</h3><p>Vice President</p><small>Avanthi Group of Colleges</small></div>
+            <div className="team-card">CO-PATRON<h3>Dr. B. Murali Krishna</h3><p>Principal</p><small>Avanthi Institute of Engineering & Technology</small></div>
+            <div className="team-card">CO-PATRON<h3>Dr. A. Chandra Sekhar</h3><p>Director – HR</p><small>Avanthi Group of Colleges</small></div>
           </div>
           <div className="organiser-strip">
             <div><span>CONVENOR</span><strong>Dr. Srilakshmi Puli (CSMD)</strong></div>
