@@ -202,21 +202,26 @@ a {
   box-sizing: border-box;
 }
 
-.hero h1 {
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
-  text-align: center;
-  font-size: clamp(48px, 12vw, 150px);
-  line-height: 1;
-  white-space: nowrap;
-  margin-left: 0;
-  margin-right: 0;
-}
+  .hero h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    font-size: clamp(28px, 9vw, 42px) !important;
+    letter-spacing: -1px;
+    white-space: nowrap;
+    margin: 0 auto;
+    padding: 0 5px;
+    transform: none;
+  }
 
-.hero h1 span {
-  margin-left: 0.08em;
-}
+  .hero h1 span {
+    margin-left: 3px;
+    font-size: inherit;
+    flex-shrink: 0;
+  }
 
 @media (max-width: 480px) {
   .hero-content {
