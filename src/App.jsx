@@ -8,10 +8,9 @@ const events = [
   { number: "01", title: "PAPER PRESENTATION", category: "TECHNICAL EVENT", description: "Present research, ideas and technical solutions with clarity and confidence.", icon: "◈", tags: ["Research", "Innovation", "Presentation"] },
   { number: "02", title: "POSTER PRESENTATION", category: "TECHNICAL EVENT", description: "Explain an innovative concept through a well-designed technical poster.", icon: "▧", tags: ["Design", "Ideas", "Communication"] },
   { number: "03", title: "PROJECT EXPO", category: "TECHNICAL EVENT", description: "Showcase projects, prototypes and practical technology-based solutions.", icon: "⌘", tags: ["Projects", "Prototype", "Innovation"] },
-  { number: "04", title: "EXPERT TALKS", category: "KNOWLEDGE SESSION", description: "Gain insights into emerging technologies, industry trends and career pathways.", icon: "✦", tags: ["Industry", "Learning", "Technology"] },
-  { number: "05", title: "TECHNICAL QUIZ", category: "TECHNICAL EVENT", description: "Challenge your knowledge of computing, science and emerging technologies.", icon: "?", tags: ["Quiz", "Knowledge", "Challenge"] },
-  { number: "07", title: "CODE TANTRA", category: "TECHNICAL EVENT", description: "Put your programming logic and coding skills to the test.", icon: "</>", tags: ["Coding", "Logic", "Programming"] },
-  { number: "11", title: "SKILL TEST", category: "CHALLENGE EVENT", description: "Demonstrate your abilities through a range of skill-based tasks.", icon: "✓", tags: ["Skills", "Accuracy", "Challenge"] },
+  { number: "04", title: "TECHNICAL QUIZ", category: "TECHNICAL EVENT", description: "Challenge your knowledge of computing, science and emerging technologies.", icon: "?", tags: ["Quiz", "Knowledge", "Challenge"] },
+  { number: "05", title: "CODE TANTRA", category: "TECHNICAL EVENT", description: "Put your programming logic and coding skills to the test.", icon: "</>", tags: ["Coding", "Logic", "Programming"] },
+  { number: "06", title: "SKILL TEST", category: "CHALLENGE EVENT", description: "Demonstrate your abilities through a range of skill-based tasks.", icon: "✓", tags: ["Skills", "Accuracy", "Challenge"] },
 ];
 
 function App() {
@@ -202,7 +201,7 @@ function App() {
 
           <div className="event-category">
             <h3><span /> CSE EVENTS</h3>
-            <span className="category-count">01 — 11</span>
+            <span className="category-count">01 — 06</span>
           </div>
 
           <div className="event-grid">
