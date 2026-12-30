@@ -936,9 +936,14 @@ a {
     letter-spacing: 4px;
   }
 
-  .hero h1 {
-    font-size: clamp(55px, 15vw, 90px);
-  }
+ 
+.hero h1 {
+  font-size: clamp(38px, 11.5vw, 64px);
+  white-space: nowrap;
+  width: 100%;
+  text-align: center;
+  letter-spacing: -1px;
+}
 
   .hero h1 span {
     margin-left: 5px;
