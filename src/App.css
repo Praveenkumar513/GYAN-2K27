@@ -1199,3 +1199,155 @@ a {
   outline: 3px solid #93c5fd;
   outline-offset: 2px;
 }
+/* =================================
+   GYAN 2K27 HEADER RESPONSIVENESS
+================================= */
+
+.brand-text {
+  min-width: 0;
+}
+
+.navbar .brand strong {
+  white-space: nowrap;
+  font-size: clamp(13px, 1.15vw, 17px);
+  letter-spacing: clamp(1px, 0.2vw, 3px);
+}
+
+.navbar .brand small {
+  white-space: nowrap;
+}
+
+@media (max-width: 650px) {
+  .navbar .brand {
+    gap: 8px;
+  }
+
+  .navbar .brand-symbol {
+    width: 36px;
+    height: 36px;
+    font-size: 21px;
+    flex-shrink: 0;
+  }
+
+  .navbar .brand strong {
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+
+  .navbar .brand small {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+}
+
+/* =================================
+   LEADERSHIP & GUIDANCE ALIGNMENT
+================================= */
+
+.team-section {
+  width: 100%;
+}
+
+.patron-feature {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto 25px;
+  padding: 38px 25px;
+  text-align: center;
+  border: 1px solid var(--blue);
+  background: linear-gradient(145deg, #111b36, #090e20);
+}
+
+.patron-feature h3 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(17px, 2vw, 24px);
+  margin: 20px 0 12px;
+}
+
+.patron-feature p {
+  color: var(--cyan);
+  font-size: 17px;
+}
+
+.patron-feature small {
+  display: block;
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+.patron-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.patron-grid .team-card {
+  grid-column: span 2;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.patron-grid .team-card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.patron-grid .team-card:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+.patron-grid .team-card h3 {
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+.organiser-strip {
+  max-width: 1100px;
+  margin: 25px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.organiser-strip > div {
+  min-width: 0;
+  padding: 25px;
+  text-align: center;
+  border: 1px solid var(--border);
+  background: linear-gradient(145deg, #111b36, #090e20);
+}
+
+.organiser-strip span {
+  display: block;
+  color: var(--cyan);
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.organiser-strip strong {
+  color: var(--white);
+  font-size: 15px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
+  .patron-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .patron-grid .team-card,
+  .patron-grid .team-card:nth-child(4),
+  .patron-grid .team-card:nth-child(5) {
+    grid-column: auto;
+  }
+
+  .organiser-strip {
+    grid-template-columns: 1fr;
+  }
+}
