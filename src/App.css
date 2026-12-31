@@ -233,7 +233,7 @@ a {
   }
 
   .hero h1 {
-    font-size: clamp(30px, 9vw, 42px);
+    font-size: clamp(26px, 8vw, 38px);
     letter-spacing: -2px;
   }
 
@@ -1381,44 +1381,5 @@ a {
 
   .organiser-strip {
     grid-template-columns: 1fr;
-  }
-}
-/* FIX: GYAN 2K27 HERO HEADING ON MOBILE */
-.hero {
-  overflow: hidden;
-}
-
-.hero-content {
-  width: 100%;
-  max-width: 100%;
-  min-width: 0;
-  box-sizing: border-box;
-}
-
-.hero h1 {
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
-  text-align: center;
-  font-size: clamp(48px, 12vw, 150px);
-  line-height: 1;
-  white-space: nowrap;
-  margin-left: 0;
-  margin-right: 0;
-}
-
-.hero h1 span {
-  margin-left: 0.08em;
-}
-
-@media (max-width: 480px) {
-  .hero-content {
-    padding-left: 12px;
-    padding-right: 12px;
-  }
-
-  .hero h1 {
-    font-size: clamp(42px, 13vw, 62px);
-    letter-spacing: -2px;
   }
 }
