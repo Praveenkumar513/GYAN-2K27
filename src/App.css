@@ -1385,7 +1385,7 @@ a {
 }
 @media screen and (max-width: 480px) {
   .hero h1 {
-    font-size: 20px !important;
+    font-size: clamp(26px, 8vw, 90px) !important;
     color: red !important;
   }
 }
