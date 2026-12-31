@@ -236,7 +236,6 @@ a {
     font-size: clamp(30px, 9vw, 42px);
     letter-spacing: -2px;
   }
-}
 
   .hero h1 span {
     margin-left: 5px;
