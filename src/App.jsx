@@ -384,7 +384,7 @@ function EventCard({ event, onRegister }) {
       </div>
 
       <button className="event-link" onClick={() => onRegister(event)}>
-        EXPLORE EVENT <span><button class="btn"><a href="https://docs.google.com/forms/d/e/1FAIpQLSfkdbzENq9jgQQXH1NS-jrUksNENhlbEpQhZk6Rk-EtIs8FyA/viewform?usp=publish-editor">Register Here</a></button>
+        EXPLORE EVENT <span><button class="btn"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdyhbPWDY9KFNeHUx-9DK7ma8VvVWVahLcL0FzOQCQX9OV-mQ/viewform">Register Here</a></button>
 </span>
       </button>
     </article>
